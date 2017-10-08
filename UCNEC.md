@@ -1,4 +1,4 @@
-# UCNEC: Open Source Multiplataform Numeric Electromagnetic Code GUI based on NEC2++
+# UCNEC: Open Source (GPL3) Multiplataform Numeric Electromagnetic Code GUI based on NEC2++
 
 ![UCNEC_Logo](https://github.com/lncgomz/UCNEC/blob/master/Images/logo.png)
 
