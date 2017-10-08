@@ -1,6 +1,6 @@
 # UCNEC: Open Source Multiplataform Numeric Electromagnetic Code GUI based on NEC2++
 
-
+![UCNEC_Logo](https://github.com/lncgomz/UCNEC/blob/master/Images/logo.png)
 
 It is a multi-platform and open-source GUI, developed as an undergraduate thesis for the telecommunications school of the faculty of engineering of the University of Carabobo.
 
