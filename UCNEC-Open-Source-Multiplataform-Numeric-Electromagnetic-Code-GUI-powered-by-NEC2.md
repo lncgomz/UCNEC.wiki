@@ -1,4 +1,4 @@
-# Open Source Multiplataform Numeric Electromagnetic Code GUI based on NEC2++
+# UCNEC: Open Source Multiplataform Numeric Electromagnetic Code GUI based on NEC2++
 
 It is a multi-platform and open-source GUI, developed as an undergraduate thesis for the telecommunications school of the faculty of engineering of the University of Carabobo.
 
@@ -12,5 +12,20 @@ Its main functionality is to provide an interactive medium for the simulation of
 * Minimum SWR frequency
 * Antenna Bandwidth
 
+## Instalation
 
+### Windows
 
+Unpack content of UCNEC.zip folder and execute .jar file by double click or thought command line:
+
+`java -jar UCNEC.jar`
+
+### Linux
+
+Install necpp following instructions from [here](https://github.com/tmolteno/necpp)
+Unpack content of UCNEC.zip folder and execute .jar file by double click or thought command line:
+
+`java -jar UCNEC.jar`
+
+## Systems Requirements
+* Java JRE 8 
