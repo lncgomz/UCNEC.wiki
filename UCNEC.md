@@ -14,7 +14,7 @@ Its main functionality is to provide an interactive medium for the simulation of
 * Minimum SWR frequency
 * Antenna Bandwidth
 
-## Instalation
+## Installation
 
 ### Windows
 
