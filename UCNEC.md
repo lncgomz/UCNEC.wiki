@@ -24,7 +24,8 @@ Unpack content of UCNEC.zip folder and execute .jar file by double click or thou
 
 ### Linux
 
-Install necpp following instructions from [here](https://github.com/tmolteno/necpp)
+Install necpp following instructions from [here](https://github.com/tmolteno/necpp).
+
 Unpack content of UCNEC.zip folder and execute .jar file by double click or thought command line:
 
 `java -jar UCNEC.jar`
