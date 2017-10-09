@@ -30,7 +30,8 @@ Unpack content of UCNEC.zip folder and execute .jar file by double click or thou
 `java -jar UCNEC.jar`
 
 ## Systems Requirements
-Processor: 1 GHz or faster
-RAM: 1 gigabyte (GB) for 32-bit or 64-bit
-Hard disk space: 100 MB
-Display: 800x600
+
+* Processor: 1 GHz or faster
+* RAM: 1 gigabyte (GB) for 32-bit or 64-bit
+* Hard disk space: 100 MB
+* Display: 800x600
